@@ -2,6 +2,7 @@
 #include "sqlcsv/utils.hpp"
 #include <fstream>
 #include <stdexcept>
+#include <algorithm>
 
 namespace sqlcsv {
 
